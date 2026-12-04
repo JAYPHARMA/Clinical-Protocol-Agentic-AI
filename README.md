@@ -1,5 +1,7 @@
 # Clinical Trial Protocol RAG + Agentic Extraction
 
+Repository maintained by [JAYPHARMA](https://github.com/JAYPHARMA). Based on an MIT-licensed project; see [LICENSE](LICENSE) for the original copyright notice.
+
 A portfolio project applying RAG and agentic AI techniques to clinical trial
 protocol documents.
 
